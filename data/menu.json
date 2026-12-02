@@ -1,5 +1,5 @@
 {
- "fetched": "1 Dec 2026",
+ "fetched": "2 Dec 2026",
  "days": [
   {
    "day": "Monday",
@@ -52,18 +52,18 @@
   },
   {
    "day": "Tuesday",
-   "date": "2026-12-01",
+   "date": "2026-12-08",
    "meals": {
     "Breakfast": {
      "time": "07:15 - 09:30",
      "items": [
       "Choice of Egg",
-      "Moong Sprout (अंकुरित)",
-      "Cornflakes",
+      "Boiled Chana Sprout",
+      "Chocos",
       "Bread + Butter + Jam",
-      "Onion Tomato Utappam",
-      "Sambar",
-      "Peanut Chutney",
+      "Coleslaw S/W",
+      "Sweet Daliya",
+      "Tomato Ketchup",
       "Banana",
       "Tea + Coffee + Bournvita",
       "Milk"
@@ -72,28 +72,28 @@
     "Lunch": {
      "time": "11:30 - 13:30",
      "items": [
-      "Corn Chaat",
-      "Gobhi Mutter Dry",
-      "Rajma Masala",
-      "Red Masoor Dal",
-      "Azwaini Paratha/Chapati (limited)",
+      "Peanut Chaat (60% + 40%)",
+      "Gobhi Mutter",
+      "Palak Corn",
+      "Dal Makhani",
+      "Chapati",
       "Plain Rice",
       "Plain Curd",
-      "Sambar",
-      "Pyaaz Ki Chutney"
+      "Lahsun Chutney (dry)"
      ]
     },
     "Dinner": {
      "time": "18:45 - 20:15",
      "items": [
-      "Lemon + Onion",
-      "Khatta Meetha Pumpkin",
-      "Chole Masala",
-      "Puri/Chapati (limited)",
-      "Jeera Rice",
+      "Mirch Ke Tapore",
+      "Aloo Rassa",
+      "Chana Dal Tadka",
+      "Chapati/Bati",
+      "Plain Rice",
+      "Manchow Soup",
       "Rasam",
-      "Pineapple Sheera",
-      "Pyaaz Ki Chutney"
+      "Churma",
+      "Lahsun Chutney"
      ]
     }
    }
@@ -141,7 +141,7 @@
       "Plain Rice",
       "Veg Hot and Sour Soup",
       "Rasam",
-      "Coriander Chutney"
+      "Lahsun Chutney"
      ]
     }
    }
@@ -224,7 +224,7 @@
       "Mix Veg Raita",
       "Butter Scotch Ice Cream",
       "Sambar",
-      "Pyaaz Ki Chutney"
+      "Lahsun Chutney"
      ]
     },
     "Dinner": {
@@ -237,7 +237,7 @@
       "Peas Pulao",
       "Chapati",
       "Rasam",
-      "Tomato Chutney"
+      "Lahsun Chutney"
      ]
     }
    }
@@ -276,7 +276,7 @@
     "Dinner": {
      "time": "18:45 - 20:15",
      "items": [
-      "Pasta Salad (red Sauce)",
+      "Papadi Chaat (more Papadi)",
       "Methi Mutter Masala",
       "Whole Masoor Dal",
       "Chapati",
@@ -311,7 +311,7 @@
     "Lunch": {
      "time": "12:00 - 14:00",
      "items": [
-      "Green Salad (cucumber, beetroot, carrot, radish)",
+      "Koshimbir Salad",
       "Paneer Lababdar",
       "Chicken Biryani",
       "Naan/Chapati (limited)",
@@ -325,7 +325,7 @@
     "Dinner": {
      "time": "18:45 - 20:15",
      "items": [
-      "Papadi Chaat (more Papadi)",
+      "Green Salad (cucumber, beetroot, carrot, radish)",
       "Aloo Palak",
       "Moong Dal Tadka",
       "Chapati",
