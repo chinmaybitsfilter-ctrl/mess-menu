@@ -1,5 +1,5 @@
 {
- "fetched": "5 Dec 2026",
+ "fetched": "6 Dec 2026",
  "days": [
   {
    "day": "Monday",
@@ -245,19 +245,19 @@
   },
   {
    "day": "Saturday",
-   "date": "2026-12-05",
+   "date": "2026-12-12",
    "meals": {
     "Breakfast": {
      "time": "07:15 - 09:30",
      "items": [
       "Choice of Egg",
       "Boiled Mix Sprout Tadka",
-      "Cornflakes",
+      "Chocos",
       "Bread + Butter + Jam",
-      "Veg Upma",
+      "Vada Pav",
       "Sweet Daliya",
-      "Tomato Chutney",
-      "Cut Apple",
+      "Green Chutney/Lahsun Chutney/Fry Chilli",
+      "Guava",
       "Tea + Coffee + Bournvita",
       "Milk"
      ]
@@ -266,25 +266,24 @@
      "time": "11:30 - 13:30",
      "items": [
       "Crispy Corn",
-      "Ragda Mutter",
+      "Kala Chana Masala",
       "Curd/Butter",
-      "Mix Veg Paratha",
+      "Aloo Paratha/Chapati (limited)",
       "Plain Rice",
       "Sambar",
-      "Lahsun Chutney (dry)"
+      "Tomato Chutney"
      ]
     },
     "Dinner": {
      "time": "18:45 - 20:15",
      "items": [
-      "Papadi Chaat (more Papadi)",
-      "Methi Mutter Masala",
-      "Whole Masoor Dal",
-      "Chapati",
-      "Plain Rice",
-      "Manchow Soup",
+      "Bhel Puri (sep Veg & Mix with Papadi )",
+      "Sarson Ka Saag",
+      "Dal Makhani",
+      "Missi Roti/Chapati",
+      "Onion Rice",
+      "Veg Clear Soup",
       "Rasam",
-      "Chocolate Barfi",
       "Pyaaz Ki Chutney"
      ]
     }
