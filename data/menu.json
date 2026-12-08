@@ -1,21 +1,20 @@
 {
- "fetched": "7 Dec 2026",
+ "fetched": "8 Dec 2026",
  "days": [
   {
    "day": "Monday",
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "meals": {
     "Breakfast": {
      "time": "07:15 - 09:30",
      "items": [
       "Choice of Egg",
-      "Boiled Mix Sprout Tadka",
-      "Cornflakes",
+      "Moth Sprout (ankurit)",
+      "Chocos",
       "Bread + Butter + Jam",
-      "Masala Dosa",
-      "Sambhar",
-      "Peanut Chutney",
-      "Cut Pineapple",
+      "Bread Pakoda",
+      "Green Chutney",
+      "Orange",
       "Tea + Coffee + Bournvita",
       "Milk"
      ]
@@ -23,29 +22,27 @@
     "Lunch": {
      "time": "11:30 - 13:30",
      "items": [
-      "Sabudana Vada",
-      "Baingan Bharta",
-      "Rajma Raseela",
-      "Dal Panchratan",
-      "Sattu Ke Parathe",
+      "Green Salad (cucumber, beetroot, carrot, radish)",
+      "Raw Banana Masala",
+      "Rajma Masala",
+      "Butter Dal",
+      "Chapati",
       "Plain Rice",
       "Plain Curd",
       "Sambar",
-      "Pyaaz Ki Chutney"
+      "Lahsun Chutney (dry)"
      ]
     },
     "Dinner": {
      "time": "18:45 - 20:15",
      "items": [
       "Green Salad (cucumber, beetroot, carrot, radish)",
-      "Gatta Curry",
-      "Mix Dal",
+      "Gobhi Mutter",
+      "Dal Makhani",
       "Chapati",
-      "Plain Rice",
-      "Palak Soup",
-      "Rasam",
-      "Moong Dal Halwa",
-      "Lahsun Chutney"
+      "Veg Hot & Sour Soup",
+      "Gajjar Ka Halwa",
+      "Pyaaz Ki Chutney"
      ]
     }
    }
