@@ -1,5 +1,5 @@
 {
- "fetched": "9 Dec 2026",
+ "fetched": "10 Dec 2026",
  "days": [
   {
    "day": "Monday",
@@ -98,19 +98,19 @@
   },
   {
    "day": "Wednesday",
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "meals": {
     "Breakfast": {
      "time": "07:15 - 09:30",
      "items": [
       "Choice of Egg",
-      "Moth Sprout (ankurit)",
-      "Cornflakes",
+      "Boiled Chana Sprout",
+      "Chocos",
       "Bread + Butter + Jam",
-      "Gobhi Paratha",
-      "Curd",
-      "Pikcle",
-      "Cut Apple",
+      "Masala S/W",
+      "Sweet Daliya",
+      "Tomato Ketchup",
+      "Papaya",
       "Tea + Coffee + Bournvita",
       "Milk"
      ]
@@ -118,13 +118,14 @@
     "Lunch": {
      "time": "11:30 - 13:30",
      "items": [
-      "Corn Tikki",
-      "Paneer Amritsari",
-      "Chicken Home Style",
-      "Onion Rice",
-      "Chapati",
+      "Green Salad (cucumber, beetroot, carrot, radish)",
+      "Mutter Paneer (chopped Gravy)",
+      "Hariyali Chicken",
+      "Tikona Paratha",
+      "Peas Pulao",
+      "Boondi Raita",
       "Sambar",
-      "Tomato Chutney"
+      "Pyaaz Ki Chutney"
      ]
     },
     "Dinner": {
@@ -132,12 +133,12 @@
      "items": [
       "Lemon + Onion",
       "Pav Bhaji",
-      "PAV/Chapati (limited)",
-      "Veg Fried Rice",
-      "Veg Clear Soup",
+      "Red Masoor",
+      "PAV/Chapati",
+      "Plain Rice",
       "Rasam",
-      "Chocolate Barfi",
-      "Sweet Chutney"
+      "Hot Choco Milk",
+      "Lahsun Chutney"
      ]
     }
    }
