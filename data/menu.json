@@ -1,5 +1,5 @@
 {
- "fetched": "11 Dec 2026",
+ "fetched": "12 Dec 2026",
  "days": [
   {
    "day": "Monday",
@@ -9,7 +9,7 @@
      "time": "07:15 - 09:30",
      "items": [
       "Choice of Egg",
-      "Moth Sprout (ankurit)",
+      "Moth Sprout (Ã Â¤ÂÃ Â¤ÂÃ Â¤ÂÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¿Ã Â¤Â¤)",
       "Chocos",
       "Bread + Butter + Jam",
       "Bread Pakoda",
@@ -55,7 +55,7 @@
      "time": "07:15 - 09:30",
      "items": [
       "Choice of Egg",
-      "Moong Sprout (ankurit)",
+      "Moong Sprout (Ã Â¤ÂÃ Â¤ÂÃ Â¤ÂÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¿Ã Â¤Â¤)",
       "Cornflakes",
       "Bread + Butter + Jam",
       "Veg Poha",
@@ -193,48 +193,48 @@
   },
   {
    "day": "Friday",
-   "date": "2026-12-11",
+   "date": "2026-12-04",
    "meals": {
     "Breakfast": {
      "time": "07:15 - 09:30",
      "items": [
       "Choice of Egg",
       "Boiled Soya Sprout",
-      "Cornflakes",
+      "Chocos",
       "Bread + Butter + Jam",
-      "Moong Dal Chilla",
-      "Sweet Daliya",
+      "Rawa Idli",
+      "Sambar",
       "Coconut Chutney",
-      "Cut Pineapple",
-      "Tea + Coffee + Bournvita"
+      "Papaya",
+      "Tea + Coffee + Bournvita",
+      "Milk"
      ]
     },
     "Lunch": {
      "time": "11:30 - 13:30",
      "items": [
-      "Koshimbir Salad",
-      "Capsicum Pitla",
-      "Aloo Gobhi",
-      "Dal Makhani",
-      "Puri/Chapati",
-      "Peas Pulao",
+      "Veg Bullets",
+      "Mix Veg Dry",
+      "Mix Kathol",
+      "Moong Dal Tadka",
+      "Chapati",
+      "Jeera Rice",
+      "Mix Veg Raita",
+      "Butter Scotch Ice Cream",
       "Sambar",
-      "Plain Curd",
-      "Choco Chips Ice Cream",
-      "Lahsun Chutney (dry)"
+      "Lahsun Chutney"
      ]
     },
     "Dinner": {
      "time": "18:45 - 20:15",
      "items": [
       "Green Salad (cucumber, beetroot, carrot, radish)",
-      "Tofu Masala",
+      "Soya Chaap",
       "Egg Curry",
-      "Mix Dal Tadka",
+      "Butter Dal Tadka",
       "Peas Pulao",
       "Chapati",
       "Rasam",
-      "Shahi Tukda",
       "Lahsun Chutney"
      ]
     }
