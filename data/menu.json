@@ -1,5 +1,5 @@
 {
- "fetched": "13 Dec 2026",
+ "fetched": "14 Dec 2026",
  "days": [
   {
    "day": "Monday",
@@ -289,18 +289,19 @@
   },
   {
    "day": "Sunday",
-   "date": "2026-12-13",
+   "date": "2026-12-06",
    "meals": {
     "Breakfast": {
      "time": "08:00 - 10:00",
      "items": [
       "Choice of Egg",
       "Boiled Soya Sprout",
-      "Cornflakes",
+      "Chocos",
       "Bread + Butter + Jam",
-      "Mutter Kulcha",
+      "Misal Pav",
+      "Millets Porridge",
       "Onion + Lemon",
-      "Cut Apple",
+      "Guava",
       "Tea + Coffee + Bournvita",
       "Milk"
      ]
@@ -308,27 +309,28 @@
     "Lunch": {
      "time": "12:00 - 14:00",
      "items": [
-      "Green Salad (cucumber, beetroot, carrot, radish)",
-      "Paneer Handi",
+      "Koshimbir Salad",
+      "Paneer Lababdar",
       "Chicken Biryani",
-      "Garlic Naan/Chapati (limited)",
-      "Dum Biryani",
+      "Naan/Chapati (limited)",
+      "Kashmiri Pulao",
       "Sambar",
       "Boondi Raita",
-      "Pyaaz Ki Chutney"
+      "Mango/C",
+      "Tomato Chutney"
      ]
     },
     "Dinner": {
      "time": "18:45 - 20:15",
      "items": [
-      "Masala Fries",
-      "Veg Makhani",
-      "Tamato Dal (arhar Dal)",
+      "Green Salad (cucumber, beetroot, carrot, radish)",
+      "Aloo Palak",
+      "Moong Dal Tadka",
       "Chapati",
       "Plain Rice",
+      "Tomato Soup",
       "Rasam",
-      "Hot Badam Milk",
-      "Lahsun Chutney"
+      "Tomato Chutney"
      ]
     }
    }
