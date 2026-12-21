@@ -1,5 +1,5 @@
 {
- "fetched": "20 Dec 2026",
+ "fetched": "21 Dec 2026",
  "days": [
   {
    "day": "Monday",
@@ -266,7 +266,7 @@
   },
   {
    "day": "Sunday",
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "meals": {
     "Breakfast": {
      "time": "08:00 - 10:00",
@@ -274,10 +274,10 @@
       "Choice of Egg 2pcs",
       "Cornflakes",
       "Bread + Jam",
-      "Masala S/W",
+      "Methi Thepla",
       "Sweet Daliya",
-      "Tomato Ketchup",
-      "Cut Apple",
+      "Green Chutney",
+      "Papaya",
       "Tea + Coffee",
       "Milk"
      ]
@@ -286,24 +286,23 @@
      "time": "12:00 - 14:00",
      "items": [
       "Onion Salad",
-      "Matar Paneer",
-      "Chicken Curry",
+      "Paneer Lahori",
+      "Chicken Home Style",
       "Chapati",
-      "Biryani Pulav",
-      "Boondi Raita",
+      "Plain Rice",
       "Lahsun Chutney"
      ]
     },
     "Dinner": {
      "time": "18:45 - 20:15",
      "items": [
-      "Lemon + Onion",
-      "Khatta Meetha Pumpkin",
-      "Chole Masala",
-      "Puri/Chapati (limited)",
-      "Jeera Rice",
+      "Green Salad",
+      "Gajar Mutter",
+      "Mix Dal",
+      "Chapati",
+      "Plain Rice",
       "Lahsun Chutney",
-      "Boondi Raita"
+      "Gajar Ka Halwa"
      ]
     }
    }
