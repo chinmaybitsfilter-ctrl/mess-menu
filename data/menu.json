@@ -1,5 +1,5 @@
 {
- "fetched": "22 Dec 2026",
+ "fetched": "23 Dec 2026",
  "days": [
   {
    "day": "Monday",
@@ -47,7 +47,7 @@
   },
   {
    "day": "Tuesday",
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "meals": {
     "Breakfast": {
      "time": "07:15 - 09:30",
@@ -55,10 +55,10 @@
       "Choice of Egg 2pcs",
       "Cornflakes",
       "Bread + Jam",
-      "Onion Uttapam",
-      "Sambar",
-      "Coconut Chutney",
-      "Papaya",
+      "Veg Poha",
+      "Sev",
+      "Lemon + Onion",
+      "Pineapple",
       "Tea + Coffee",
       "Milk"
      ]
@@ -66,10 +66,9 @@
     "Lunch": {
      "time": "11:30 - 13:30",
      "items": [
-      "Fryms",
-      "Kadhi Pakoda",
-      "Veg. Khichdi",
-      "Madrasi Aloo",
+      "Green Salad",
+      "Gatta Curry",
+      "Black Masoor Dal",
       "Chapati",
       "Plain Rice",
       "Lahsun Chutney"
@@ -79,12 +78,12 @@
      "time": "18:45 - 20:15",
      "items": [
       "Green Salad",
-      "Sarso Ka Saag",
-      "Dal Lahsooni",
-      "Missi Roti/Chapati Ltd",
+      "Achari Aloo",
+      "Rajma Rasila",
+      "Chapati",
       "Plain Rice",
       "Lahsun Chutney",
-      "Sooji Sheera"
+      "Manchow Soup"
      ]
     }
    }
