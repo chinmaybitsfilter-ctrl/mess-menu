@@ -1,5 +1,5 @@
 {
- "fetched": "26 Dec 2026",
+ "fetched": "27 Dec 2026",
  "days": [
   {
    "day": "Monday",
@@ -246,19 +246,19 @@
   },
   {
    "day": "Saturday",
-   "date": "2026-12-26",
+   "date": "2027-01-02",
    "meals": {
     "Breakfast": {
      "time": "07:15 - 09:30",
      "items": [
       "Choice of Egg 2pcs",
-      "Moth Speout",
-      "Cornflakes",
+      "Boiled Mix Sprout",
+      "Chocos",
       "Bread + Butter + Jam",
       "Bhaji",
       "Pav",
       "Onion + Lemon",
-      "Banana",
+      "Orange",
       "Tea + Coffee",
       "Milk(250ml)"
      ]
@@ -267,29 +267,28 @@
      "time": "11:30 - 13:30",
      "items": [
       "Green Salad",
-      "Crispy Corn",
-      "Tawa Veg.",
-      "Rajma Masala",
-      "Chapati",
+      "Mix. Bhajia",
+      "Kala Chana Masala",
+      "Butter",
+      "Aloo Paratha",
       "Plain Rice",
       "Sambar",
-      "Mix Veg Raita",
-      "Lahsun Chutney"
+      "Plain Curd",
+      "Pyaaz Ki Chutney"
      ]
     },
     "Dinner": {
      "time": "18:45 - 20:15",
      "items": [
       "Green Salad",
-      "Veg Korma",
-      "Dal Tadka",
+      "Gobi Masala",
+      "Kali Masoor Dal",
       "Chapati",
       "Plain Rice",
       "Rasam",
       "Lahsun Chutney",
-      "Tomato Soup",
-      "Hot Badam Milk",
-      "Breakfast 85/-"
+      "Hot N Sour Soup",
+      "Coconut Barfi"
      ]
     }
    }
