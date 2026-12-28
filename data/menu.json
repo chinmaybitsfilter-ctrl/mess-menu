@@ -1,5 +1,5 @@
 {
- "fetched": "27 Dec 2026",
+ "fetched": "28 Dec 2026",
  "days": [
   {
    "day": "Monday",
@@ -295,19 +295,19 @@
   },
   {
    "day": "Sunday",
-   "date": "2026-12-27",
+   "date": "2027-01-03",
    "meals": {
     "Breakfast": {
      "time": "08:00 - 10:00",
      "items": [
       "Choice of Egg 2pcs",
-      "Black Chana Sprout",
-      "Chocos",
+      "Boiled Soya Bean",
+      "Cornflakes",
       "Bread + Butter + Jam",
-      "Methi Thepla",
+      "Suji Upma",
       "Sweet Daliya",
-      "Green Chutney",
-      "Papaya",
+      "Adrak Chutney",
+      "Pineapple",
       "Tea + Coffee",
       "Milk(250ml)"
      ]
@@ -316,27 +316,27 @@
      "time": "12:00 - 14:00",
      "items": [
       "Green Salad",
-      "Paneer Lahori",
-      "Chicken Home Style",
+      "Paneer Makhani",
+      "Chicken Kukupaka",
       "Chapati",
       "Plain Rice",
       "Sambar",
-      "Mix Veg Raita",
-      "Pyaaz Ki Chutney"
+      "Boondi Raita",
+      "Rice Phirni",
+      "Tomato Chutney"
      ]
     },
     "Dinner": {
      "time": "18:45 - 20:15",
      "items": [
       "Green Salad",
-      "Gajar Mutter",
-      "Mix Dal",
+      "Dum Aloo",
+      "Chana Dal Tadka",
       "Chapati",
       "Plain Rice",
       "Rasam",
       "Lahsun Chutney",
-      "Gajar Ka Halwa",
-      "Lunch 95/- (special 125/-)"
+      "Manchow Soup"
      ]
     }
    }
