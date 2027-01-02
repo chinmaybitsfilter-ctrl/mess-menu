@@ -1,5 +1,5 @@
 {
- "fetched": "1 Jan 2027",
+ "fetched": "2 Jan 2027",
  "days": [
   {
    "day": "Monday",
@@ -201,19 +201,19 @@
   },
   {
    "day": "Friday",
-   "date": "2027-01-01",
+   "date": "2026-12-25",
    "meals": {
     "Breakfast": {
      "time": "07:15 - 09:30",
      "items": [
       "Choice of Egg 2pcs",
-      "Black Chana Sprout",
-      "Cornflakes",
+      "Moong Sprout",
+      "Chocos",
       "Bread + Butter + Jam",
-      "Bread Pakoda",
+      "Suji Upma",
       "Sweet Daliya",
-      "Tomato Ketchup",
-      "Papaya",
+      "Adrak Chutney",
+      "Cut Apple",
       "Tea + Coffee",
       "Milk(250ml)"
      ]
@@ -222,27 +222,32 @@
      "time": "11:30 - 13:30",
      "items": [
       "Green Salad",
-      "Corn Palak",
-      "Mix Veg",
-      "Dal Maharani",
+      "Aloo Beans Mutter",
+      "Soya Handi",
+      "Moong Dal Tadka",
       "Chapati",
       "Plain Rice",
       "Sambar",
-      "Mix Veg Raita",
-      "Lahsun Chutney"
+      "Plain Curd",
+      "Shahi Tukda",
+      "Tomato Chutney"
      ]
     },
     "Dinner": {
      "time": "18:45 - 20:15",
      "items": [
-      "Green Salad",
-      "Sarso Ka Saag",
-      "Moong Dal Tadka",
-      "Missi Roti/Chapati Ltd",
+      "Mix Bhajiya",
+      "Gatta Curry",
+      "Red Masoor Tadka",
       "Plain Rice",
+      "Chapati",
       "Rasam",
       "Lahsun Chutney",
-      "Atta Halwa"
+      "Manchow Soup",
+      "1. Choice Off Egg (breakfast) Is Limited- (2 Egg)",
+      "3- Fruits( Breakfast ) Limited- 1 Portion",
+      "5. Chicken Dish Is Limited -2 Pc with Curry",
+      "Cost Per Meal : -"
      ]
     }
    }
